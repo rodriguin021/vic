@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d20">
+  <title>Uma missão para Victoria ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">♥　 ✦　♥　 ✧　♥</div>
+  <main class="shell">
+    <section class="screen active" id="intro">
+      <div class="eyebrow">UMA MISSÃO ESPECIAL</div>
+      <div class="big-heart">♥</div>
+      <h1>Princesa, tenho um desafio<br><span>para você... ❤️</span></h1>
+      <p class="lead">Prepare sua mente, meu amor... escondi uma mensagem muito especial no final desse jogo.</p>
+      <button class="primary" id="startBtn">Começar a missão <span>➜</span></button>
+      <p class="tiny">Dica: cada resposta te deixa mais perto da surpresa.</p>
+    </section>
+
+    <section class="screen" id="riddle">
+      <div class="progress"><span>FASE 1 DE 2</span><span>CHARADA</span></div>
+      <div class="progress-track"><i></i></div>
+      <div class="tag">🔎 DESVENDE O ENIGMA</div>
+      <h2>Qual é a palavra?</h2>
+      <div class="riddle-card">
+        <div class="quote">“</div>
+        <p>Não posso ser comprado, mas posso ser dado. Não posso ser visto, mas pode ser sentido. Quando é verdadeiro, transforma até os dias mais comuns.</p>
+        <div class="quote end">”</div>
+      </div>
+      <p class="hint">Uma palavra, quatro letras...</p>
+      <form id="answerForm">
+        <input id="answerInput" type="text" placeholder="Digite sua resposta..." autocomplete="off" aria-label="Resposta da charada">
+        <button class="primary" type="submit">Responder</button>
+      </form>
+      <p class="feedback" id="riddleFeedback" aria-live="polite"></p>
+    </section>
+
+    <section class="screen" id="hangman">
+      <div class="progress"><span>FASE 2 DE 2</span><span>JOGO DA FORCA</span></div>
+      <div class="progress-track second"><i></i></div>
+      <div class="tag">💌 A ÚLTIMA SURPRESA</div>
+      <h2>Descubra a mensagem</h2>
+      <p class="lead small">Escolha as letras e complete o que eu quero te dizer.</p>
+      <div class="game-card">
+        <div class="hangman-art" id="hangmanArt" aria-label="Desenho da forca">
+          <svg viewBox="0 0 180 150" role="img" aria-hidden="true">
+            <path d="M25 135 H145 M55 135 V15 H125 V32" />
+            <circle class="part head" cx="125" cy="47" r="15"/>
+            <path class="part body" d="M125 62 V99 M125 72 L103 88 M125 72 L147 88 M125 99 L106 124 M125 99 L144 124"/>
+          </svg>
+        </div>
+        <div class="mistakes" id="mistakes">Erros: 0 de 6</div>
+        <div class="word" id="wordSlots" aria-label="Letras da palavra"></div>
+        <div class="keyboard" id="keyboard"></div>
+      </div>
+      <p class="feedback" id="gameFeedback" aria-live="polite"></p>
+      <button class="text-button" id="resetBtn">Recomeçar o jogo</button>
+    </section>
+
+    <section class="screen" id="win">s
+      <div class="confetti">✦　♥　✧　♥　✦</div>
+      <div class="big-heart pulse">♥</div>
+      <div class="eyebrow">MISSÃO CONCLUÍDA</div>
+      <h1>Parabéns!<br><span>❤️❤️❤️</span></h1>
+      <p class="lead">Se você chegou até aqui, saiba que; 
+
+Sei que faz pouco tempo que a gente se conhece, mas, mesmo nesse pouco tempo, você conseguiu se tornar alguém muito especial para mim. É incrível como uma pessoa pode chegar de repente e fazer tanta diferença nos nossos dias.
+
+Quero que saiba que eu te amo muito e que sou muito feliz por ter você na minha vida. Talvez eu não consiga encontrar sempre as palavras certas para demonstrar tudo o que sinto, mas quero que minhas atitudes mostrem o quanto você é importante para mim.
+
+Não prometo que todos os dias serão perfeitos, mas prometo que sempre vou procurar dar o meu melhor por nós, cuidar de você, te apoiar, te fazer sorrir e encontrar motivos para ver esse seu sorriso lindo.
+
+Quero construir momentos especiais ao seu lado, criar lembranças que vamos guardar com carinho e fazer você se sentir amada todos os dias.
+
+Obrigado por ter chegado à minha vida. Você é muito especial para mim. ❤️
+
+Eu te amo muito! ❤️. Você é muito especial para mim!</p>
+      <p class="signature">Com carinho, de alguém que te ama. 💗</p>
+      <button class="primary" id="againBtn">Jogar novamente ↻</button>
+    </section>
+  </main>
+  <footer>feito com carinho ♥</footer>
+  <script src="script.js"></script>
+</body>
+</html>
